@@ -1,0 +1,8 @@
+/Clock_18857.X/build/
+/Clock_18857.X/dist/
+/Clock_18857.X/.generated_files/
+/Clock_18857.X/nbproject/private/
+/Clock_18857.X/nbproject/Makefile-*
+/Clock_18857.X/nbproject/Package-*
+*.log
+*.log.inx
